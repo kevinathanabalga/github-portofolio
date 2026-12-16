@@ -1,13 +1,39 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Kevinatha Prawira Nabalga Sitompul
-===========================================================================================================================================================
+## Kevinatha Prawira Nabalga Sitompul
+Junior Unity and Roblox Developer
 
-* 🌍  I'm based in Amsterdam,Kota Wisata,Jawa Barat
-* ✉️  You can contact me at [kevinatha.nabalga.2002@gmail.com](mailto:kevinatha.nabalga.2002@gmail.com)
+About Me
+--
+Lorem ipsum dolor sit amet consectetur adipiscing elit tempor, nostrud ipsum.
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" alt="C#" title="C#" width="36" height="36" /></a><a href="https://lua.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/lua-colored.svg" alt="Lua" title="Lua" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a>
-</p>
+Lorem ipsum dolor sit amet consectetur adipiscing elit tempor, nostrud ipsum. Laborum in accusamus mollit pariatur esse. Odio commodo nisi cupidatat mollit sunt sit minim, cillum commodo.
 
-### Socials
+Current Focus: Lorem ipsum dolor sit amet consectetur adipiscing elit tempor, nostrud ipsum.
 
-<p align="left"> <a href="https://www.github.com/kevinathanabalga" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
+How to reach me: [Linkedin](-) | [Email](-) 
+
+### 
+|  Game Name1 | Game Name2 |
+|:---|:---|
+|<img width="400" height="225" alt="2026-12-16 13-52-11 (online-video-cutter com)" src="(github link)" /><br>Description:<br>Lorem ipsum dolor sit amet consectetur adipiscing elit tempor, nostrud ipsum. Laborum in accusamus mollit pariatur esse. Odio commodo nisi cupidatat mollit sunt sit minim, cillum commodo. |<img width="400" height="225" alt="Banner_001" src="(github link)" /><br>Description:<br>Lorem ipsum dolor sit amet consectetur adipiscing elit tempor, nostrud ipsum. Laborum in accusamus mollit pariatur esse. |
+|Playtest|[Playtest](itch io link)|
+|[Repository](github link)|Private Repository|
+
+|     Game Name3| Game Name4    |
+|:---|:---|
+|  <img width="400" height="225" alt="InsectKiller" src="(github link)" /><br>Description:<br> orem ipsum dolor sit amet consectetur adipiscing elit tempor, nostrud ipsum. Laborum in accusamus mollit pariatur esse. Odio commodo nisi cupidatat mollit sunt sit minim, cillum commodo. Mollit veniam sint dignissimos qui labore sint non. Magna quis aute adipiscing sed quis. Sed adipiscing iusto sint dolore do velit mollit et, incididunt amet veniam mollit. |<img width="400" height="225" alt="651193042-fad5715d-cf6b-48a8-94fe-172eca8a0b65" src="github link" /><br>Description:<br><br>Lorem ipsum dolor sit amet consectetur adipiscing elit tempor, nostrud ipsum. Laborum in accusamus mollit pariatur esse. Odio commodo nisi cupidatat mollit sunt sit minim, cillum commodo. Mollit veniam sint dignissimos qui labore sint non.<br><br><br>  |
+|[Playtest](itch io link)|[Playtest](itch io link)|
+|[Repository](github link)|[Repository](github link)|
+
+Tools
+--
+Game Engine: Unity,VSCode,Roblox Studio
+
+
+
+
+<!--
+
+
+
+
+-->
